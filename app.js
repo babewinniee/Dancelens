@@ -136,6 +136,8 @@ async function load(el,input){
  showProgress(ref);msg('');await new Promise(resolve=>setTimeout(resolve,32))
  URL.revokeObjectURL(el.src);await wait(el,'loadeddata',()=>{el.src=URL.createObjectURL(f);el.load()})
  if(!isFinite(el.duration)||!el.duration)throw Error('无法读取时长')
+ if(!el.videoWidth||!el.videoHeight)throw Error('当前浏览器无法解码视频画面，请换用 Safari 或转为 H.264 MP4。')
+ let wasMuted=el.muted;el.muted=true;try{await el.play();await new Promise(ok=>requestAnimationFrame(ok));el.pause()}catch{}el.muted=wasMuted
  let a=await analyze(el,ref)
  phase(ref?'正在提取参考风格':'正在生成运镜方案',99)
  await wait(el,'seeked',()=>el.currentTime=0)
