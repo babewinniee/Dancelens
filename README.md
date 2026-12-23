@@ -6,7 +6,7 @@
 
 DanceLens 是一个在浏览器里运行的舞蹈视频编辑器原型。它根据画面变化生成第一版运镜，允许你在播放时暂停，说清哪几秒不满意，再回放对比。
 
-**[看一次迭代](docs/experiment.md) · [读算法与限制](docs/implementation.md) · [看评测方案](docs/evaluation.md)**
+**[在线体验](https://babewinniee.github.io/Dancelens/)** · [看一次迭代](docs/experiment.md) · [读算法与限制](docs/implementation.md) · [看评测方案](docs/evaluation.md)
 
 ## 先看一次失败的尝试
 
@@ -26,7 +26,7 @@ V4 到 V5 同时改变了三个因素，很难说是哪一个起作用。于是 
 
 ## 60 秒体验
 
-1. 下载并解压整个仓库，在桌面浏览器中打开根目录的 `index.html`。保留同目录的 `style.css` 和 `app.js`。无需安装依赖、登录或提供 API Key。
+1. 直接打开 **[在线编辑器](https://babewinniee.github.io/Dancelens/)**（视频仅在本机浏览器处理，无需安装依赖、登录或提供 API Key；也可下载仓库后在桌面浏览器中打开根目录的 `index.html`，保留同目录的 `style.css` 和 `app.js`）。
 2. 选一段自己有权使用的 15–30 秒视频。建议从主体清楚、机位较稳、有一次明显重心变化的单人舞蹈开始。
 3. 点播放，切换「看原片」比较构图。看到不舒服的地方暂停，在「说想法」里输入「这里太晃」。
 4. 查看命中的时间范围，循环回放或撤销。想保留旋转时，试试「5 到 9 秒有点晕，保留旋转」。两个选段部分重叠时，先调整或删除原选段。
