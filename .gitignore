@@ -1,0 +1,11 @@
+.DS_Store
+.env*
+node_modules/
+private/
+recordings/
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.webm
+*.log
